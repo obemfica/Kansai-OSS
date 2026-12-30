@@ -1,0 +1,27 @@
+name: Build Kansai
+
+on:
+  push:
+    branches: [ main ]
+    tags: [ "v*" ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build Kansai.exe (unsigned)
+        shell: pwsh
+        run: |
+          ./compilar.ps1
+
+      - name: Upload unsigned artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Kansai-unsigned
+          path: dist/Kansai.exe

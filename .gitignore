@@ -1,0 +1,13 @@
+dist/
+releases/
+release_out/
+*.dat
+*.dat.bak
+*.csv
+*.xlsx
+*.docx
+*.zip
+*.log
+*.tmp
+*.pending
+*.downloading
