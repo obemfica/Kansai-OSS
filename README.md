@@ -21,5 +21,8 @@ O executável será gerado em `dist\Kansai.exe` (build limpo e não ofuscado).
 ## Apoie o projeto
 Se o Kansai facilita seu trabalho em campo, você pode apoiar o projeto pelo botão **♥ Apoie este projeto** dentro do aplicativo (Pix ou [GitHub Sponsors](https://github.com/sponsors/obemfica)).
 
+## Code Signing Policy
+Free code signing provided by [SignPath.io](https://signpath.io/), certificate by [SignPath Foundation](https://signpath.org/).
+
 ## Licença
 Distribuído sob a licença **MIT**. Veja [LICENSE](LICENSE).
